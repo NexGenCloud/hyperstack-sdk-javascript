@@ -17,7 +17,7 @@ import FlavorObjectFields from './FlavorObjectFields';
 /**
  * The InstanceResizePayload model module.
  * @module model/InstanceResizePayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class InstanceResizePayload {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateEmailPreferenceInput model module.
  * @module model/UpdateEmailPreferenceInput
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UpdateEmailPreferenceInput {
     /**

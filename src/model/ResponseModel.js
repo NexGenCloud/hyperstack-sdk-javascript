@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ResponseModel model module.
  * @module model/ResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResponseModel {
     /**

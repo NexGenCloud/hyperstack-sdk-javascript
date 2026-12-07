@@ -23,7 +23,7 @@ import VolumeAttachmentFields from './VolumeAttachmentFields';
 /**
  * The InstanceFields model module.
  * @module model/InstanceFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class InstanceFields {
     /**

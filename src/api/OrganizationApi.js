@@ -23,7 +23,7 @@ import UpdateOrganizationResponseModel from '../model/UpdateOrganizationResponse
 /**
 * Organization service.
 * @module api/OrganizationApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class OrganizationApi {
 

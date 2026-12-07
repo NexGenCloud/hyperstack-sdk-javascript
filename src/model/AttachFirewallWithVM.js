@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AttachFirewallWithVM model module.
  * @module model/AttachFirewallWithVM
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class AttachFirewallWithVM {
     /**

@@ -17,7 +17,7 @@ import UserEnhancedMetricsResponseFields from './UserEnhancedMetricsResponseFiel
 /**
  * The UserEnhancedMetricsResponse model module.
  * @module model/UserEnhancedMetricsResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UserEnhancedMetricsResponse {
     /**

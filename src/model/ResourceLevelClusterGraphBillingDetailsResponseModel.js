@@ -17,7 +17,7 @@ import ResourceLevelGraphBillingDetailVolume from './ResourceLevelGraphBillingDe
 /**
  * The ResourceLevelClusterGraphBillingDetailsResponseModel model module.
  * @module model/ResourceLevelClusterGraphBillingDetailsResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelClusterGraphBillingDetailsResponseModel {
     /**

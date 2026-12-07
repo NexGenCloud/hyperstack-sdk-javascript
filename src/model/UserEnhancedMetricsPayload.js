@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UserEnhancedMetricsPayload model module.
  * @module model/UserEnhancedMetricsPayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UserEnhancedMetricsPayload {
     /**

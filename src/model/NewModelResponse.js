@@ -17,7 +17,7 @@ import NewConfigurationsResponse from './NewConfigurationsResponse';
 /**
  * The NewModelResponse model module.
  * @module model/NewModelResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class NewModelResponse {
     /**

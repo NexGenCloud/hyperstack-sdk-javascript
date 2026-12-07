@@ -17,7 +17,7 @@ import AutoTopup from './AutoTopup';
 /**
  * The GetAutoTopupResponse model module.
  * @module model/GetAutoTopupResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GetAutoTopupResponse {
     /**

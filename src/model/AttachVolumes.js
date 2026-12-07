@@ -17,7 +17,7 @@ import AttachVolumeFields from './AttachVolumeFields';
 /**
  * The AttachVolumes model module.
  * @module model/AttachVolumes
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class AttachVolumes {
     /**

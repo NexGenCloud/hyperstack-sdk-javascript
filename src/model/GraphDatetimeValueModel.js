@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GraphDatetimeValueModel model module.
  * @module model/GraphDatetimeValueModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GraphDatetimeValueModel {
     /**

@@ -17,7 +17,7 @@ import InviteFields from './InviteFields';
 /**
  * The InviteUserResponseModel model module.
  * @module model/InviteUserResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class InviteUserResponseModel {
     /**

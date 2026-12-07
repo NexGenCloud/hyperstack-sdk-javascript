@@ -26,7 +26,7 @@ import Volumes from '../model/Volumes';
 /**
 * Volume service.
 * @module api/VolumeApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class VolumeApi {
 

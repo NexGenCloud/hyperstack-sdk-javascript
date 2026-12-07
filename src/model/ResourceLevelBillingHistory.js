@@ -18,7 +18,7 @@ import ResourceLevelBillingHistoryResources from './ResourceLevelBillingHistoryR
 /**
  * The ResourceLevelBillingHistory model module.
  * @module model/ResourceLevelBillingHistory
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelBillingHistory {
     /**

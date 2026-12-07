@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ObjectStorageRegionResponse model module.
  * @module model/ObjectStorageRegionResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ObjectStorageRegionResponse {
     /**

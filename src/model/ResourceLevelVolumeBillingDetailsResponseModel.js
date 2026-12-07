@@ -17,7 +17,7 @@ import ResourceLevelBillingDetailsVolume from './ResourceLevelBillingDetailsVolu
 /**
  * The ResourceLevelVolumeBillingDetailsResponseModel model module.
  * @module model/ResourceLevelVolumeBillingDetailsResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelVolumeBillingDetailsResponseModel {
     /**

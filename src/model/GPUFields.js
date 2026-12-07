@@ -17,7 +17,7 @@ import GPURegionFields from './GPURegionFields';
 /**
  * The GPUFields model module.
  * @module model/GPUFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GPUFields {
     /**

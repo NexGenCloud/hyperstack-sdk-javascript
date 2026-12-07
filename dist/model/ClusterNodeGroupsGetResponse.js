@@ -27,7 +27,7 @@ function _toPrimitive(t, e) { if ("object" != _typeof(t) || !t) return t; var r;
 /**
  * The ClusterNodeGroupsGetResponse model module.
  * @module model/ClusterNodeGroupsGetResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 var ClusterNodeGroupsGetResponse = /*#__PURE__*/function () {
   /**

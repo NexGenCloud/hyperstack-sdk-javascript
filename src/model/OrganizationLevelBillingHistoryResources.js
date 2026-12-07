@@ -18,7 +18,7 @@ import OrganizationLevelBillingHistoryResponseMetrics from './OrganizationLevelB
 /**
  * The OrganizationLevelBillingHistoryResources model module.
  * @module model/OrganizationLevelBillingHistoryResources
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class OrganizationLevelBillingHistoryResources {
     /**

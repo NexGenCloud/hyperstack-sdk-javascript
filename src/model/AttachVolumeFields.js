@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AttachVolumeFields model module.
  * @module model/AttachVolumeFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class AttachVolumeFields {
     /**

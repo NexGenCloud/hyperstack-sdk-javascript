@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The FirewallEnvironmentFields model module.
  * @module model/FirewallEnvironmentFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class FirewallEnvironmentFields {
     /**

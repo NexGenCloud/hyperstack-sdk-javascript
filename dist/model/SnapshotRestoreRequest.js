@@ -29,7 +29,7 @@ function _toPrimitive(t, e) { if ("object" != _typeof(t) || !t) return t; var r;
 /**
  * The SnapshotRestoreRequest model module.
  * @module model/SnapshotRestoreRequest
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 var SnapshotRestoreRequest = /*#__PURE__*/function () {
   /**

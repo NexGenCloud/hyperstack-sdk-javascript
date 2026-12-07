@@ -17,7 +17,7 @@ import GetCreditAndThresholdInfo from './GetCreditAndThresholdInfo';
 /**
  * The GetCreditAndThresholdInfoInResponse model module.
  * @module model/GetCreditAndThresholdInfoInResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GetCreditAndThresholdInfoInResponse {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ResourceLevelBillingDetailsVolumeAttributes model module.
  * @module model/ResourceLevelBillingDetailsVolumeAttributes
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelBillingDetailsVolumeAttributes {
     /**

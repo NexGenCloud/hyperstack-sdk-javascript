@@ -18,7 +18,7 @@ import Pagination from './Pagination';
 /**
  * The BillingHistoryFineTuning model module.
  * @module model/BillingHistoryFineTuning
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class BillingHistoryFineTuning {
     /**

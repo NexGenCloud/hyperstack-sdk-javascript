@@ -17,7 +17,7 @@ import UserConsent from './UserConsent';
 /**
  * The UserConsentsResponse model module.
  * @module model/UserConsentsResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UserConsentsResponse {
     /**

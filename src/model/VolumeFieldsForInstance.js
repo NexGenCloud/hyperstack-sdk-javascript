@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The VolumeFieldsForInstance model module.
  * @module model/VolumeFieldsForInstance
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class VolumeFieldsForInstance {
     /**

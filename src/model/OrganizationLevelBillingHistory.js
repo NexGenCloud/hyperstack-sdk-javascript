@@ -17,7 +17,7 @@ import OrganizationLevelBillingHistoryResources from './OrganizationLevelBilling
 /**
  * The OrganizationLevelBillingHistory model module.
  * @module model/OrganizationLevelBillingHistory
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class OrganizationLevelBillingHistory {
     /**

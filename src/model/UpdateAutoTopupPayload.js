@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateAutoTopupPayload model module.
  * @module model/UpdateAutoTopupPayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UpdateAutoTopupPayload {
     /**

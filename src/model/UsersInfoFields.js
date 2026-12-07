@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UsersInfoFields model module.
  * @module model/UsersInfoFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UsersInfoFields {
     /**

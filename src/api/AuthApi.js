@@ -22,7 +22,7 @@ import UserOrganizationsResponse from '../model/UserOrganizationsResponse';
 /**
 * Auth service.
 * @module api/AuthApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class AuthApi {
 

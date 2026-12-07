@@ -19,7 +19,7 @@ import ClusterNodeGroupFields from './ClusterNodeGroupFields';
 /**
  * The ClusterFields model module.
  * @module model/ClusterFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ClusterFields {
     /**

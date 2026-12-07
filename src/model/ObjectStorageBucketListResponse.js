@@ -17,7 +17,7 @@ import ObjectStorageBucketResponse from './ObjectStorageBucketResponse';
 /**
  * The ObjectStorageBucketListResponse model module.
  * @module model/ObjectStorageBucketListResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ObjectStorageBucketListResponse {
     /**

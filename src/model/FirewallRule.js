@@ -17,7 +17,7 @@ import SecurityGroupRuleFields from './SecurityGroupRuleFields';
 /**
  * The FirewallRule model module.
  * @module model/FirewallRule
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class FirewallRule {
     /**

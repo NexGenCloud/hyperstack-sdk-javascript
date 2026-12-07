@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The GetInstanceLogsResponse model module.
  * @module model/GetInstanceLogsResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GetInstanceLogsResponse {
     /**

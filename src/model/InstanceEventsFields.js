@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The InstanceEventsFields model module.
  * @module model/InstanceEventsFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class InstanceEventsFields {
     /**

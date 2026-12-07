@@ -25,7 +25,7 @@ import ResponseModel from '../model/ResponseModel';
 /**
 * Firewalls service.
 * @module api/FirewallsApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class FirewallsApi {
 

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The Metrics model module.
  * @module model/Metrics
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class Metrics {
     /**

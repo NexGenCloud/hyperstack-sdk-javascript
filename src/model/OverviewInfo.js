@@ -18,7 +18,7 @@ import VolumeOverviewFields from './VolumeOverviewFields';
 /**
  * The OverviewInfo model module.
  * @module model/OverviewInfo
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class OverviewInfo {
     /**

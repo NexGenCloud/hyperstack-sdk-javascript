@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The Pagination model module.
  * @module model/Pagination
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class Pagination {
     /**

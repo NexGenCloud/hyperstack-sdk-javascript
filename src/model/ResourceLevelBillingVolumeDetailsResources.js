@@ -18,7 +18,7 @@ import ResourceLevelBillingDetailsVolumeMetrics from './ResourceLevelBillingDeta
 /**
  * The ResourceLevelBillingVolumeDetailsResources model module.
  * @module model/ResourceLevelBillingVolumeDetailsResources
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelBillingVolumeDetailsResources {
     /**

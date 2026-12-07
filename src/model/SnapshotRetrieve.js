@@ -17,7 +17,7 @@ import SnapshotRetrieveFields from './SnapshotRetrieveFields';
 /**
  * The SnapshotRetrieve model module.
  * @module model/SnapshotRetrieve
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class SnapshotRetrieve {
     /**

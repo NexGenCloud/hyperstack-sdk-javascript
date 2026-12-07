@@ -17,7 +17,7 @@ import BillingHistoryServerlessInference from './BillingHistoryServerlessInferen
 /**
  * The TokenBasedBillingHistoryResponse model module.
  * @module model/TokenBasedBillingHistoryResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class TokenBasedBillingHistoryResponse {
     /**

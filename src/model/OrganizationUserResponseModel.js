@@ -17,7 +17,7 @@ import RbacRoleField from './RbacRoleField';
 /**
  * The OrganizationUserResponseModel model module.
  * @module model/OrganizationUserResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class OrganizationUserResponseModel {
     /**

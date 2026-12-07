@@ -17,7 +17,7 @@ import UsersInfoFields from './UsersInfoFields';
 /**
  * The AddUserInfoSuccessResponseModel model module.
  * @module model/AddUserInfoSuccessResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class AddUserInfoSuccessResponseModel {
     /**

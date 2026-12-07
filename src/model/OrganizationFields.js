@@ -17,7 +17,7 @@ import OrganizationUserResponseModel from './OrganizationUserResponseModel';
 /**
  * The OrganizationFields model module.
  * @module model/OrganizationFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class OrganizationFields {
     /**

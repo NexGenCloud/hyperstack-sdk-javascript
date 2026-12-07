@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The AttachVolumesPayload model module.
  * @module model/AttachVolumesPayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class AttachVolumesPayload {
     /**

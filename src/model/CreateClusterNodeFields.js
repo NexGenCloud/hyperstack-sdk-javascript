@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateClusterNodeFields model module.
  * @module model/CreateClusterNodeFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class CreateClusterNodeFields {
     /**

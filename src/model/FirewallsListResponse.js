@@ -17,7 +17,7 @@ import FirewallDetailFields from './FirewallDetailFields';
 /**
  * The FirewallsListResponse model module.
  * @module model/FirewallsListResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class FirewallsListResponse {
     /**

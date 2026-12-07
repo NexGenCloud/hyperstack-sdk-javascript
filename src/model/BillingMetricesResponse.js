@@ -17,7 +17,7 @@ import BillingMetricesFields from './BillingMetricesFields';
 /**
  * The BillingMetricesResponse model module.
  * @module model/BillingMetricesResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class BillingMetricesResponse {
     /**

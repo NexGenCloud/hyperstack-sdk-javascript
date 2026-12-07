@@ -17,7 +17,7 @@ import ImageFields from './ImageFields';
 /**
  * The Image model module.
  * @module model/Image
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class Image {
     /**

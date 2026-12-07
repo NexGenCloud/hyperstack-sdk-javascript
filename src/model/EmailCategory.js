@@ -17,7 +17,7 @@ import EmailCategoryChild from './EmailCategoryChild';
 /**
  * The EmailCategory model module.
  * @module model/EmailCategory
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class EmailCategory {
     /**

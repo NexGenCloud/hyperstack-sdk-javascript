@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SecurityRulesProtocolFields model module.
  * @module model/SecurityRulesProtocolFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class SecurityRulesProtocolFields {
     /**

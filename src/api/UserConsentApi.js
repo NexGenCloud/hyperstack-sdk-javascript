@@ -24,7 +24,7 @@ import UserConsentsResponse from '../model/UserConsentsResponse';
 /**
 * UserConsent service.
 * @module api/UserConsentApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class UserConsentApi {
 

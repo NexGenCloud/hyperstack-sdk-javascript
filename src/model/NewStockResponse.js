@@ -17,7 +17,7 @@ import NewModelResponse from './NewModelResponse';
 /**
  * The NewStockResponse model module.
  * @module model/NewStockResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class NewStockResponse {
     /**

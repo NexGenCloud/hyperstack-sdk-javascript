@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateSnapshotPayload model module.
  * @module model/CreateSnapshotPayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class CreateSnapshotPayload {
     /**

@@ -17,7 +17,7 @@ import UserPermissionFields from './UserPermissionFields';
 /**
  * The GetUserPermissionsResponseModel model module.
  * @module model/GetUserPermissionsResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GetUserPermissionsResponseModel {
     /**

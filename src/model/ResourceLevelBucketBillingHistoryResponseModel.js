@@ -17,7 +17,7 @@ import ResourceLevelBillingHistory from './ResourceLevelBillingHistory';
 /**
  * The ResourceLevelBucketBillingHistoryResponseModel model module.
  * @module model/ResourceLevelBucketBillingHistoryResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelBucketBillingHistoryResponseModel {
     /**

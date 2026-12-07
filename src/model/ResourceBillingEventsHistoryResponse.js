@@ -17,7 +17,7 @@ import ResourceBillingEventsHistoryMetrics from './ResourceBillingEventsHistoryM
 /**
  * The ResourceBillingEventsHistoryResponse model module.
  * @module model/ResourceBillingEventsHistoryResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceBillingEventsHistoryResponse {
     /**

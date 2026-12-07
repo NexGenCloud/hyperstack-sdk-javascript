@@ -17,7 +17,7 @@ import ResourceLevelBillingBucketDetailsResources from './ResourceLevelBillingBu
 /**
  * The ResourceLevelGraphBillingDetailsBucket model module.
  * @module model/ResourceLevelGraphBillingDetailsBucket
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ResourceLevelGraphBillingDetailsBucket {
     /**

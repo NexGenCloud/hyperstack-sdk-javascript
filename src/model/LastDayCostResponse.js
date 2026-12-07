@@ -17,7 +17,7 @@ import LastDayCostFields from './LastDayCostFields';
 /**
  * The LastDayCostResponse model module.
  * @module model/LastDayCostResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class LastDayCostResponse {
     /**

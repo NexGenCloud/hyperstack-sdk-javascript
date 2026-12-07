@@ -17,7 +17,7 @@ import ContractDiscountPlanFields from './ContractDiscountPlanFields';
 /**
  * The CustomerContractFields model module.
  * @module model/CustomerContractFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class CustomerContractFields {
     /**

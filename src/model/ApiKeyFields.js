@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ApiKeyFields model module.
  * @module model/ApiKeyFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ApiKeyFields {
     /**

@@ -19,7 +19,7 @@ import SecurityGroupRuleFields from './SecurityGroupRuleFields';
 /**
  * The FirewallDetailFields model module.
  * @module model/FirewallDetailFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class FirewallDetailFields {
     /**

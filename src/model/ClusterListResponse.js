@@ -17,7 +17,7 @@ import ClusterFields from './ClusterFields';
 /**
  * The ClusterListResponse model module.
  * @module model/ClusterListResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ClusterListResponse {
     /**

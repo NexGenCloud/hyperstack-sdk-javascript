@@ -17,7 +17,7 @@ import KeypairEnvironmentFeatures from './KeypairEnvironmentFeatures';
 /**
  * The KeypairEnvironmentFields model module.
  * @module model/KeypairEnvironmentFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class KeypairEnvironmentFields {
     /**

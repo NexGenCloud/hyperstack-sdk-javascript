@@ -17,7 +17,7 @@ import OverviewInfo from './OverviewInfo';
 /**
  * The DashboardInfoResponse model module.
  * @module model/DashboardInfoResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class DashboardInfoResponse {
     /**

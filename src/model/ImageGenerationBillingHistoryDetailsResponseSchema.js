@@ -17,7 +17,7 @@ import BillingHistoryImageGenerationDetails from './BillingHistoryImageGeneratio
 /**
  * The ImageGenerationBillingHistoryDetailsResponseSchema model module.
  * @module model/ImageGenerationBillingHistoryDetailsResponseSchema
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ImageGenerationBillingHistoryDetailsResponseSchema {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The BetaAccessStatusItem model module.
  * @module model/BetaAccessStatusItem
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class BetaAccessStatusItem {
     /**

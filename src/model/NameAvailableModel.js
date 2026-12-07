@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The NameAvailableModel model module.
  * @module model/NameAvailableModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class NameAvailableModel {
     /**

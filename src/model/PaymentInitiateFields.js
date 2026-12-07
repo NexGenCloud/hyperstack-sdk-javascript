@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The PaymentInitiateFields model module.
  * @module model/PaymentInitiateFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class PaymentInitiateFields {
     /**

@@ -25,7 +25,7 @@ import VMQuota from '../model/VMQuota';
 /**
 * Environment service.
 * @module api/EnvironmentApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class EnvironmentApi {
 

@@ -19,7 +19,7 @@ import UserDefaultChoicesForUserResponse from '../model/UserDefaultChoicesForUse
 /**
 * UserDetailChoice service.
 * @module api/UserDetailChoiceApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class UserDetailChoiceApi {
 

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The ConsentTemplatesResponse model module.
  * @module model/ConsentTemplatesResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ConsentTemplatesResponse {
     /**

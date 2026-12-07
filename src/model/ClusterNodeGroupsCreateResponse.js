@@ -18,7 +18,7 @@ import ClusterNodeGroupFields from './ClusterNodeGroupFields';
 /**
  * The ClusterNodeGroupsCreateResponse model module.
  * @module model/ClusterNodeGroupsCreateResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ClusterNodeGroupsCreateResponse {
     /**

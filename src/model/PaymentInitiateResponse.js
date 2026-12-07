@@ -17,7 +17,7 @@ import PaymentInitiateFields from './PaymentInitiateFields';
 /**
  * The PaymentInitiateResponse model module.
  * @module model/PaymentInitiateResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class PaymentInitiateResponse {
     /**

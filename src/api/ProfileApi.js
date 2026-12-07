@@ -22,7 +22,7 @@ import ResponseModel from '../model/ResponseModel';
 /**
 * Profile service.
 * @module api/ProfileApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class ProfileApi {
 

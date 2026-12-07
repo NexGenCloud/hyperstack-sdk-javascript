@@ -17,7 +17,7 @@ import ApiKeyFields from './ApiKeyFields';
 /**
  * The GetApiKeysResponseModel model module.
  * @module model/GetApiKeysResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class GetApiKeysResponseModel {
     /**

@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateSecurityRulePayload model module.
  * @module model/CreateSecurityRulePayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class CreateSecurityRulePayload {
     /**

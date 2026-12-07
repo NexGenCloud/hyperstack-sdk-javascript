@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The BetaAccessRequestFields model module.
  * @module model/BetaAccessRequestFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class BetaAccessRequestFields {
     /**

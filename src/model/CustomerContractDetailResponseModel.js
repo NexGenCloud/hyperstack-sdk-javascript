@@ -17,7 +17,7 @@ import CustomerContractFields from './CustomerContractFields';
 /**
  * The CustomerContractDetailResponseModel model module.
  * @module model/CustomerContractDetailResponseModel
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class CustomerContractDetailResponseModel {
     /**

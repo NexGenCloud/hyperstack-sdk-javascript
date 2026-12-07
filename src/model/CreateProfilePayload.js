@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The CreateProfilePayload model module.
  * @module model/CreateProfilePayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class CreateProfilePayload {
     /**

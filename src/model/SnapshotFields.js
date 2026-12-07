@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The SnapshotFields model module.
  * @module model/SnapshotFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class SnapshotFields {
     /**

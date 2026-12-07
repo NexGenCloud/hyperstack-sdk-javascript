@@ -18,7 +18,7 @@ import EnvironmentFieldsForVolume from './EnvironmentFieldsForVolume';
 /**
  * The VolumesFields model module.
  * @module model/VolumesFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class VolumesFields {
     /**

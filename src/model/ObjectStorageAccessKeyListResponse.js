@@ -18,7 +18,7 @@ import ObjectStoragePaginationMeta from './ObjectStoragePaginationMeta';
 /**
  * The ObjectStorageAccessKeyListResponse model module.
  * @module model/ObjectStorageAccessKeyListResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ObjectStorageAccessKeyListResponse {
     /**

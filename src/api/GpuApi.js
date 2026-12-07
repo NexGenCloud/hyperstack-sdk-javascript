@@ -19,7 +19,7 @@ import GPUList from '../model/GPUList';
 /**
 * Gpu service.
 * @module api/GpuApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class GpuApi {
 

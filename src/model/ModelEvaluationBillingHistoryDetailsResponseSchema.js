@@ -17,7 +17,7 @@ import BillingHistoryModelEvalutationDetails from './BillingHistoryModelEvalutat
 /**
  * The ModelEvaluationBillingHistoryDetailsResponseSchema model module.
  * @module model/ModelEvaluationBillingHistoryDetailsResponseSchema
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ModelEvaluationBillingHistoryDetailsResponseSchema {
     /**

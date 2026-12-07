@@ -22,7 +22,7 @@ import InviteUserResponseModel from '../model/InviteUserResponseModel';
 /**
 * Invite service.
 * @module api/InviteApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 export default class InviteApi {
 

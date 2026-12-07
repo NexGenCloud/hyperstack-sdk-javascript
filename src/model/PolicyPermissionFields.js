@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The PolicyPermissionFields model module.
  * @module model/PolicyPermissionFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class PolicyPermissionFields {
     /**

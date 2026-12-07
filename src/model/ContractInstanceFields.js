@@ -17,7 +17,7 @@ import ClusterFields from './ClusterFields';
 /**
  * The ContractInstanceFields model module.
  * @module model/ContractInstanceFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class ContractInstanceFields {
     /**

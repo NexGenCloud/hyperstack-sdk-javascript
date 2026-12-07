@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The RolePolicyFields model module.
  * @module model/RolePolicyFields
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class RolePolicyFields {
     /**

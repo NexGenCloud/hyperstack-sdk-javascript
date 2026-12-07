@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The UpdateVolumePayload model module.
  * @module model/UpdateVolumePayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class UpdateVolumePayload {
     /**

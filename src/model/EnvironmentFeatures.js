@@ -16,7 +16,7 @@ import ApiClient from '../ApiClient';
 /**
  * The EnvironmentFeatures model module.
  * @module model/EnvironmentFeatures
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 class EnvironmentFeatures {
     /**

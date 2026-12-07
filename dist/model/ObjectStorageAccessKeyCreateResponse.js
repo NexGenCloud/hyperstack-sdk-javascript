@@ -30,7 +30,7 @@ function _toPrimitive(t, e) { if ("object" != _typeof(t) || !t) return t; var r;
 /**
  * The ObjectStorageAccessKeyCreateResponse model module.
  * @module model/ObjectStorageAccessKeyCreateResponse
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 var ObjectStorageAccessKeyCreateResponse = /*#__PURE__*/function () {
   /**

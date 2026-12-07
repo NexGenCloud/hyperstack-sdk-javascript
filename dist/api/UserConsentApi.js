@@ -33,7 +33,7 @@ function _toPrimitive(t, e) { if ("object" != _typeof(t) || !t) return t; var r;
 /**
 * UserConsent service.
 * @module api/UserConsentApi
-* @version v1.57.9-alpha
+* @version v1.57.12-alpha
 */
 var UserConsentApi = exports["default"] = /*#__PURE__*/function () {
   /**

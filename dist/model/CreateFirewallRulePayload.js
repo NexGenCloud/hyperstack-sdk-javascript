@@ -29,7 +29,7 @@ function _toPrimitive(t, e) { if ("object" != _typeof(t) || !t) return t; var r;
 /**
  * The CreateFirewallRulePayload model module.
  * @module model/CreateFirewallRulePayload
- * @version v1.57.9-alpha
+ * @version v1.57.12-alpha
  */
 var CreateFirewallRulePayload = /*#__PURE__*/function () {
   /**
